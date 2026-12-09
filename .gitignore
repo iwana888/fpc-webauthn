@@ -27,6 +27,10 @@ WebAuthnCoreTests
 /server/bin/_MakeRegResponse.*
 /server/bin/_auth-options.json
 
+# Legacy local requirement documents, kept only outside version control
+/Readme.txt
+/tests/readme.txt
+
 # Editor / OS files
 .vscode/
 .idea/
