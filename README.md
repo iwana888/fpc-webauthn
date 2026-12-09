@@ -280,9 +280,15 @@ and Origin configuration.
 - Production store examples, richer negative test vectors, and deployment
   integration guides are still pending.
 
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+mORMot2 is an external dependency and remains under its own license terms.
+Refer to the mORMot2 repository for details.
+
 ## Before publishing as open source
 
-- Add a `LICENSE` file. mORMot2 has its own license terms under `mORMot2/`.
 - Remove local test artifacts such as `_MakeRegResponse.*`, `_auth-options.json`,
   generated `data/*.db3` files, and build outputs if they should not be shipped.
 - Review the automatic Origin mode before exposing the demo publicly.
